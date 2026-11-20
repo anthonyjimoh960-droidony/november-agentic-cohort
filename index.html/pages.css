@@ -1,0 +1,141 @@
+!/* ==========================================================
+   TONYS Kitchen - page-specific styles
+   ========================================================== */
+
+/* ---------- Shared split layout ---------- */
+.split { display: grid; gap: 2rem; align-items: center; }
+.split > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.split-form { align-items: start; }
+
+/* Tinted info cards */
+.value-card, .package-card, .testimonial, .info-card {
+  padding: 1.5rem; background: var(--green-tint); border-color: transparent;
+}
+.info-card h2 { font-size: 1.35rem; }
+.info-card ul, .package-card ul { margin: 0; padding-left: 1.1rem; }
+.info-card li, .package-card li { margin-bottom: 0.5rem; }
+
+/* ---------- Home ---------- */
+.hero { padding: clamp(2.5rem, 6vw, 5rem) 0; }
+.hero-inner { display: grid; gap: 2rem; align-items: center; }
+.hero-text p { font-size: 1.1rem; margin-bottom: 1.75rem; }
+.hero-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+
+.hours-strip { display: grid; gap: 2rem; }
+.hours-strip h3 { margin-bottom: 0.4rem; }
+.hours-strip .btn { margin-top: 0.25rem; }
+
+.testimonial { margin: 0; }
+.testimonial p { font-family: var(--font-head); font-size: 1.05rem; }
+.testimonial footer { color: var(--green-dark); font-weight: 600; }
+
+/* ---------- Menu and gallery filters ---------- */
+.menu-controls {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 1rem; margin-bottom: 2rem;
+}
+.filter-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filter-btn {
+  padding: 0.5rem 1.1rem; background: #fff; color: var(--green-dark);
+  border: 1.5px solid var(--green); border-radius: 999px;
+  font: 500 0.95rem var(--font-body); cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.filter-btn:hover { background: var(--green-tint); }
+.filter-btn.is-active { background: var(--green); color: #fff; }
+.search-field input { min-width: min(100%, 15rem); }
+.empty-state { color: var(--muted); }
+
+/* ---------- Order ---------- */
+.order-list { margin: 0; padding: 0; list-style: none; }
+.order-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.8rem 0; border-bottom: 1px solid var(--line);
+}
+.order-item .price { display: block; font-weight: 400; }
+.qty { margin: 0; }
+.qty input { width: 5rem; text-align: center; }
+#summary-list { margin: 0 0 1rem; padding: 0; list-style: none; }
+#summary-list li { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.5rem; }
+.summary-total { max-width: none; padding-top: 1rem; border-top: 1px solid #B9D8BB; font-size: 1.1rem; }
+.note { color: #444; font-size: 0.85rem; }
+
+/* ---------- Gallery ---------- */
+.page-gallery .filter-tabs { margin-bottom: 2rem; }
+.gallery-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+.gallery-item { margin: 0; }
+.gallery-open {
+  display: block; width: 100%; padding: 0; overflow: hidden; background: none;
+  border: 0; border-radius: var(--radius); cursor: zoom-in;
+}
+.gallery-open img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 0.3s; }
+.gallery-open:hover img { transform: scale(1.04); }
+.gallery-item figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 300; display: grid; place-items: center;
+  padding: 1.5rem; background: rgba(20, 20, 20, 0.92);
+}
+.lightbox figure { max-width: min(100%, 60rem); margin: 0; text-align: center; }
+.lightbox img { width: auto; max-height: 75vh; margin: 0 auto; border-radius: var(--radius-sm); }
+.lightbox figcaption { margin-top: 1rem; color: #fff; }
+.lightbox-close {
+  position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px;
+  background: #fff; color: var(--text); border: 0; border-radius: 50%;
+  font-size: 1.75rem; line-height: 1; cursor: pointer;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list { max-width: 48rem; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item h2 { margin: 0; font-family: var(--font-body); font-size: 1.05rem; }
+.faq-question {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  width: 100%; padding: 1.1rem 0; background: none; border: 0; color: var(--text);
+  font: 600 1.05rem var(--font-body); text-align: left; cursor: pointer;
+}
+.faq-question::after { content: "+"; color: var(--green); font-size: 1.5rem; line-height: 1; }
+.faq-question[aria-expanded="true"]::after { content: "\2212"; }
+.faq-answer { padding-bottom: 1.1rem; }
+
+/* ---------- Contact ---------- */
+.contact-details p { margin-bottom: 1.1rem; }
+.map-placeholder {
+  display: grid; place-items: center; min-height: 14rem; margin-top: 1.5rem;
+  background: var(--green-tint); color: var(--green-dark);
+  border: 1.5px dashed var(--green); border-radius: var(--radius);
+}
+
+/* ---------- 404 ---------- */
+.not-found { display: grid; align-items: center; min-height: 60vh; text-align: center; }
+.not-found p { margin-inline: auto; }
+.not-found .btn-group { justify-content: center; }
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 768px) {
+  .hours-strip { grid-template-columns: repeat(3, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 900px) {
+  .hero-inner { grid-template-columns: 1.1fr 1fr; gap: 3rem; }
+  .split { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .split-form { grid-template-columns: 1.4fr 1fr; }
+  .page-events .split-form, .page-contact .split-form { grid-template-columns: 1fr 1.4fr; }
+  #order-summary { position: sticky; top: calc(var(--header-h) + 1rem); }
+}
+@media (min-width: 1080px) {
+  .gallery-grid { grid-template-columns: repeat(4, 1fr); }
+}/* ---------- Smaller images ---------- */
+.hero-img { max-height: 340px; }
+.split > img { max-height: 300px; }
+.menu-card img, .team-card img { aspect-ratio: 16 / 10; max-height: 180px; }
+.card-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.gallery-grid { gap: 0.75rem; }
+
+@media (min-width: 900px) {
+  .hero-inner { grid-template-columns: 1.4fr 1fr; }
+  .split { grid-template-columns: 1.3fr 1fr; }
+}
+@media (min-width: 1080px) {
+  .gallery-grid { grid-template-columns: repeat(5, 1fr); }
+}

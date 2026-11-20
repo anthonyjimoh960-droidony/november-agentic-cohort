@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order & Payment | Jimmys Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <div>
+        <h1>Jimmys Restaurant</h1>
+        <p>Table service and payment desk</p>
+      </div>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="resturant.html" class="nav-link">Dashboard</a>
+        <a href="order-payment.html" class="nav-link active">Order &amp; Payment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-layout">
+      <article class="order-form">
+        <h2>New Order</h2>
+
+        <form>
+          <div class="form-grid">
+            <div class="field">
+              <label for="customer-name">Customer Name</label>
+              <input id="customer-name" type="text" value="Anthony Smith">
+            </div>
+
+            <div class="field">
+              <label for="table-number">Table Number</label>
+              <input id="table-number" type="number" value="12">
+            </div>
+
+            <div class="field full-width">
+              <label for="dish">Dish</label>
+              <select id="dish">
+                <option>Grilled Chicken</option>
+                <option>Vegetable Pasta</option>
+                <option>Fish and Chips</option>
+                <option>Beef Burger</option>
+                <option>Garden Salad</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="quantity">Quantity</label>
+              <input id="quantity" type="number" value="2" min="1">
+            </div>
+
+            <div class="field">
+              <label for="time">Pickup Time</label>
+              <input id="time" type="time" value="19:30">
+            </div>
+
+            <div class="field full-width">
+              <label for="notes">Order Notes</label>
+              <textarea id="notes">Extra sauce, no onions, and please serve drinks together.</textarea>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Payment Method</label>
+            <div class="payment-options">
+              <label class="payment-option"><input type="radio" name="payment" checked> Card</label>
+              <label class="payment-option"><input type="radio" name="payment"> Cash</label>
+              <label class="payment-option"><input type="radio" name="payment"> Mobile Pay</label>
+            </div>
+          </div>
+
+          <button type="submit" class="primary-btn">Place Order</button>
+        </form>
+      </article>
+
+      <aside class="order-summary">
+        <h2>Order Summary</h2>
+
+        <div class="cart-list">
+          <div class="cart-item">
+            <div>
+              <strong>Grilled Chicken</strong>
+              <small>Qty: 2</small>
+            </div>
+            <strong>$36.00</strong>
+          </div>
+
+          <div class="cart-item">
+            <div>
+              <strong>Vegetable Pasta</strong>
+              <small>Qty: 1</small>
+            </div>
+            <strong>$18.00</strong>
+          </div>
+
+          <div class="cart-item">
+            <div>
+              <strong>Soft Drinks</strong>
+              <small>Qty: 2</small>
+            </div>
+            <strong>$8.00</strong>
+          </div>
+        </div>
+
+        <div class="total-row">
+          <span>Total</span>
+          <span>$62.00</span>
+        </div>
+
+        <div style="margin-top: 18px;">
+          <button type="button" class="secondary-btn">Process Payment</button>
+        </div>
+      </aside>
+    </section>
+  </main> 
+</body>
+</html>

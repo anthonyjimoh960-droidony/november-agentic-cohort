@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | TONYS Kitchen</title>
+<meta name="description" content="Browse the TONYS Kitchen menu: starters, mains, drinks and desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-menu">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="reservations.html">Reserve a table</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <h1>Our menu</h1>
+    <p>Everything is cooked to order. Tell us about allergies when you order.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="menu-controls">
+      <div class="filter-tabs" role="group" aria-label="Filter by category">
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
+        <button class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
+        <button class="filter-btn" data-filter="drinks" aria-pressed="false">Drinks</button>
+        <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+      </div>
+      <label class="search-field"><span class="visually-hidden">Search the menu</span>
+        <input type="search" id="menu-search" placeholder="Search dishes">
+      </label>
+    </div>
+
+    <div class="card-grid menu-grid" id="menu-grid">
+      <article class="card menu-card" data-category="starters" data-name="Chicken suya skewers">
+        <img src="assets/images/dish-suya.jpg" alt="Chicken suya skewers" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Chicken suya skewers</h3><span class="price">&#8358;3,500</span></div><p>Yaji-spiced chicken grilled over coals, with onions and tomato.</p><span class="tag">Spicy</span></div>
+      </article>
+      <article class="card menu-card" data-category="starters" data-name="Catfish pepper soup">
+        <img src="assets/images/dish-pepper-soup.jpg" alt="Bowl of catfish pepper soup" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Catfish pepper soup</h3><span class="price">&#8358;4,000</span></div><p>A light, peppery broth with fresh catfish and herbs.</p><span class="tag">Spicy</span></div>
+      </article>
+      <article class="card menu-card" data-category="mains" data-name="Smoky jollof with grilled chicken">
+        <img src="assets/images/dish-jollof.jpg" alt="Smoky jollof rice with grilled chicken" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Smoky jollof with grilled chicken</h3><span class="price">&#8358;6,500</span></div><p>Party-style jollof rice with a charcoal-grilled chicken quarter.</p><span class="tag">Chef's pick</span></div>
+      </article>
+      <article class="card menu-card" data-category="mains" data-name="Grilled vegetable platter">
+        <img src="assets/images/dish-veggie.jpg" alt="Grilled vegetable platter" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Grilled vegetable platter</h3><span class="price">&#8358;5,000</span></div><p>Seasonal vegetables, grilled plantain and a herb dressing.</p><span class="tag">Vegetarian</span></div>
+      </article>
+      <article class="card menu-card" data-category="drinks" data-name="Chapman">
+        <img src="assets/images/drink-chapman.jpg" alt="Glass of Chapman" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Chapman</h3><span class="price">&#8358;2,000</span></div><p>Citrus, grenadine and cucumber over ice.</p><span class="tag">Non-alcoholic</span></div>
+      </article>
+      <article class="card menu-card" data-category="drinks" data-name="Zobo">
+        <img src="assets/images/drink-zobo.jpg" alt="Chilled glass of zobo" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Zobo</h3><span class="price">&#8358;1,500</span></div><p>Hibiscus drink steeped with ginger and pineapple.</p><span class="tag">Non-alcoholic</span></div>
+      </article>
+      <article class="card menu-card" data-category="desserts" data-name="Puff-puff">
+        <img src="assets/images/dessert-puff-puff.jpg" alt="Warm puff-puff" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Puff-puff</h3><span class="price">&#8358;2,000</span></div><p>Soft fried dough, dusted with sugar and served warm.</p><span class="tag">Vegetarian</span></div>
+      </article>
+      <article class="card menu-card" data-category="desserts" data-name="Fresh fruit salad">
+        <img src="assets/images/dessert-fruit.jpg" alt="Bowl of fresh fruit salad" loading="lazy">
+        <div class="card-body"><div class="card-top"><h3>Fresh fruit salad</h3><span class="price">&#8358;2,500</span></div><p>Pineapple, watermelon, mango and a squeeze of lime.</p><span class="tag">Vegetarian</span></div>
+      </article>
+    </div>
+    <p class="empty-state" id="menu-empty" hidden>No dishes match your search. Try another word or choose a different category.</p>
+    <p class="section-link"><a class="btn btn-primary" href="order.html">Order online</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+      <p>Fresh food, cooked to order and served with care.</p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <ul><li>Monday to Friday: 10:00 to 22:00</li><li>Saturday and Sunday: 09:00 to 23:00</li></ul>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <address>[Street address], Bwari, Abuja<br><a href="tel:+2340000000000">+234 000 000 0000</a><br><a href="mailto:hello@tonyskitchen.example">hello@tonyskitchen.example</a></address>
+    </div>
+    <div>
+      <h3>Quick links</h3>
+      <ul><li><a href="menu.html">Menu</a></li><li><a href="reservations.html">Reservations</a></li><li><a href="order.html">Order online</a></li><li><a href="faq.html">FAQ</a></li></ul>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 TONYS Kitchen. Demo site.</p>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+
+  
+</body>
+</html>

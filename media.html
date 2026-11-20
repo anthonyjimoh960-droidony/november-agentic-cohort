@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <head>
+  <meta charset="UTF-8">
+  <title>Create an Account</title>
+</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEXTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Create an Account</h1>
+  <p>Sign up to connect with friends.</p>
+
+  <form>
+    <label for="firstName">First name</label><br>
+    <input type="text" id="firstName" name="firstName" required><br><br>
+
+    <label for="lastName">Last name</label><br>
+    <input type="text" id="lastName" name="lastName" required><br><br>
+
+    <label for="email">Email address or mobile number</label><br>
+    <input type="text" id="email" name="email" required><br><br>
+
+    <label for="password">New password</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <label for="birthday">Date of birth</label><br>
+    <input type="date" id="birthday" name="birthday" required><br><br>
+
+    <fieldset>
+      <legend>Gender</legend>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="custom" name="gender" value="custom">
+      <label for="custom">Custom</label>
+    </fieldset>
+
+    <br>
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <p>Already have an account? <a href="#">Log in</a></p>
+</body>
+</html>

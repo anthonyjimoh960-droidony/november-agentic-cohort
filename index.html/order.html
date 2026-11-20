@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order online | TONYS Kitchen</title>
+<meta name="description" content="Order TONYS Kitchen food for pickup or delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-order">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html" aria-current="page">Order</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="reservations.html">Reserve a table</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <h1>Order online</h1>
+    <p>Pick your dishes, choose pickup or delivery, and we'll start cooking.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split split-form">
+    <form class="card form-card" id="order-form" data-demo-form novalidate>
+      <fieldset>
+        <legend>Choose your dishes</legend>
+        <ul class="order-list">
+          <li class="order-item"><div><strong>Smoky jollof with grilled chicken</strong><span class="price">&#8358;6,500</span></div><label class="qty"><span class="visually-hidden">Quantity for Smoky jollof with grilled chicken</span><input type="number" min="0" max="20" value="0" name="qty-jollof" data-price="6500"></label></li>
+          <li class="order-item"><div><strong>Chicken suya skewers</strong><span class="price">&#8358;3,500</span></div><label class="qty"><span class="visually-hidden">Quantity for Chicken suya skewers</span><input type="number" min="0" max="20" value="0" name="qty-suya" data-price="3500"></label></li>
+          <li class="order-item"><div><strong>Catfish pepper soup</strong><span class="price">&#8358;4,000</span></div><label class="qty"><span class="visually-hidden">Quantity for Catfish pepper soup</span><input type="number" min="0" max="20" value="0" name="qty-pepper-soup" data-price="4000"></label></li>
+          <li class="order-item"><div><strong>Grilled vegetable platter</strong><span class="price">&#8358;5,000</span></div><label class="qty"><span class="visually-hidden">Quantity for Grilled vegetable platter</span><input type="number" min="0" max="20" value="0" name="qty-veggie" data-price="5000"></label></li>
+          <li class="order-item"><div><strong>Chapman</strong><span class="price">&#8358;2,000</span></div><label class="qty"><span class="visually-hidden">Quantity for Chapman</span><input type="number" min="0" max="20" value="0" name="qty-chapman" data-price="2000"></label></li>
+          <li class="order-item"><div><strong>Puff-puff</strong><span class="price">&#8358;2,000</span></div><label class="qty"><span class="visually-hidden">Quantity for Puff-puff</span><input type="number" min="0" max="20" value="0" name="qty-puff-puff" data-price="2000"></label></li>
+        </ul>
+      </fieldset>
+
+      <fieldset>
+        <legend>How would you like it?</legend>
+        <label class="choice"><input type="radio" name="method" value="pickup" checked> Pickup</label>
+        <label class="choice"><input type="radio" name="method" value="delivery"> Delivery</label>
+      </fieldset>
+
+      <div class="form-row">
+        <div class="field"><label for="ord-name">Full name</label><input type="text" id="ord-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="ord-phone">Phone number</label><input type="tel" id="ord-phone" name="phone" autocomplete="tel" required></div>
+      </div>
+      <div class="field" id="address-field"><label for="ord-address">Delivery address</label><input type="text" id="ord-address" name="address" autocomplete="street-address"></div>
+      <div class="field"><label for="ord-notes">Notes for the kitchen</label><textarea id="ord-notes" name="notes" rows="3" placeholder="Allergies, spice level"></textarea></div>
+      <button type="submit" class="btn btn-primary">Place order</button>
+      <p class="form-message" role="status" aria-live="polite" hidden></p>
+    </form>
+
+    <aside class="card info-card" id="order-summary">
+      <h2>Your order</h2>
+      <p class="empty-state" id="summary-empty">Nothing here yet. Add a dish to get started.</p>
+      <ul id="summary-list"></ul>
+      <p class="summary-total">Total: <strong id="summary-total">&#8358;0</strong></p>
+      <p class="note">This is a demo. No payment is taken.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+      <p>Fresh food, cooked to order and served with care.</p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <ul><li>Monday to Friday: 10:00 to 22:00</li><li>Saturday and Sunday: 09:00 to 23:00</li></ul>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <address>[Street address], Bwari, Abuja<br><a href="tel:+2340000000000">+234 000 000 0000</a><br><a href="mailto:hello@tonyskitchen.example">hello@tonyskitchen.example</a></address>
+    </div>
+    <div>
+      <h3>Quick links</h3>
+      <ul><li><a href="menu.html">Menu</a></li><li><a href="reservations.html">Reservations</a></li><li><a href="order.html">Order online</a></li><li><a href="faq.html">FAQ</a></li></ul>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 TONYS Kitchen. Demo site.</p>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>
+  
+</body>
+</html>

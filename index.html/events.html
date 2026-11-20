@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events and catering | TONYS Kitchen</title>
+<meta name="description" content="Private dining, parties and catering from TONYS Kitchen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-events">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="reservations.html">Reserve a table</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <h1>Events and catering</h1>
+    <p>Birthdays, office lunches, weddings and everything in between.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Choose a package</h2>
+    <div class="card-grid">
+      <article class="card package-card"><h3>Private dining</h3><p>A reserved section of the restaurant for 10 to 40 guests, with a set menu and dedicated service.</p><ul><li>Set or buffet menu</li><li>Reserved space for up to 4 hours</li><li>Decoration on request</li></ul></article>
+      <article class="card package-card"><h3>Celebrations</h3><p>Birthdays, anniversaries and small weddings, planned with you from the cake to the last course.</p><ul><li>Custom menu</li><li>Cake and drinks options</li><li>Event coordinator</li></ul></article>
+      <article class="card package-card"><h3>Catering</h3><p>We cook at our kitchen and deliver to your office or venue, with serving staff if you need them.</p><ul><li>Minimum 15 guests</li><li>Delivery and setup</li><li>Packaging and serveware included</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container split split-form">
+    <div>
+      <h2>Send an enquiry</h2>
+      <p>Tell us what you have in mind. We reply within one working day with a menu and a quote.</p>
+    </div>
+    <form class="card form-card" id="events-form" data-demo-form novalidate>
+      <div class="form-row">
+        <div class="field"><label for="ev-name">Full name</label><input type="text" id="ev-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="ev-phone">Phone number</label><input type="tel" id="ev-phone" name="phone" autocomplete="tel" required></div>
+      </div>
+      <div class="field"><label for="ev-email">Email</label><input type="email" id="ev-email" name="email" autocomplete="email" required></div>
+      <div class="form-row">
+        <div class="field"><label for="ev-type">Event type</label>
+          <select id="ev-type" name="type" required><option value="">Choose</option><option>Private dining</option><option>Celebration</option><option>Catering</option><option>Other</option></select>
+        </div>
+        <div class="field"><label for="ev-guests">Expected guests</label><input type="number" id="ev-guests" name="guests" min="1" required></div>
+      </div>
+      <div class="field"><label for="ev-date">Event date</label><input type="date" id="ev-date" name="date" required></div>
+      <div class="field"><label for="ev-message">Details</label><textarea id="ev-message" name="message" rows="4" placeholder="Venue, budget, dietary needs"></textarea></div>
+      <button type="submit" class="btn btn-primary">Send enquiry</button>
+      <p class="form-message" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">TONYS <span>Kitchen</span></a>
+      <p>Fresh food, cooked to order and served with care.</p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <ul><li>Monday to Friday: 10:00 to 22:00</li><li>Saturday and Sunday: 09:00 to 23:00</li></ul>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <address>[Street address], Bwari, Abuja<br><a href="tel:+2340000000000">+234 000 000 0000</a><br><a href="mailto:hello@tonyskitchen.example">hello@tonyskitchen.example</a></address>
+    </div>
+    <div>
+      <h3>Quick links</h3>
+      <ul><li><a href="menu.html">Menu</a></li><li><a href="reservations.html">Reservations</a></li><li><a href="order.html">Order online</a></li><li><a href="faq.html">FAQ</a></li></ul>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 TONYS Kitchen. Demo site.</p>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+  
+</body>
+</html>
