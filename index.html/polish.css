@@ -1,0 +1,188 @@
+
+
+:root {
+  --green: #2E7D32;
+  --green-dark: #1B5E20;
+  --green-tint: #E8F5E9;
+  --ink: #222222;
+  --gray: #6B6B6B;
+  --white: #FFFFFF;
+  --radius: 12px;
+  --space: clamp(1rem, 3vw, 2rem);
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  line-height: 1.2;
+  color: var(--green-dark);
+}
+
+p { max-width: 65ch; }
+
+/* Images never overflow, never blow up the page */
+img { display: block; max-width: 100%; height: auto; }
+
+/* ---------- Navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--white);
+  border-bottom: 1px solid var(--green-tint);
+}
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem var(--space);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+.nav .logo {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.nav ul { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.nav a { color: var(--ink); text-decoration: none; }
+.nav a:hover,
+.nav a[aria-current="page"] { color: var(--green); text-decoration: underline; text-underline-offset: 6px; }
+
+/* ---------- Hero: the one bold moment ---------- */
+.hero {
+  position: relative;
+  min-height: 70vh;
+  display: grid;
+  align-items: end;
+  color: var(--white);
+  background: var(--green-dark);
+}
+.hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero::after { /* keeps text readable over any photo */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 40, 12, 0.85), rgba(10, 40, 12, 0.1) 70%);
+}
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space);
+  padding-bottom: calc(var(--space) * 2);
+}
+.hero h1 { color: var(--white); font-size: clamp(2.2rem, 6vw, 4rem); margin: 0 0 0.5rem; }
+.hero p { font-size: 1.2rem; margin: 0 0 1.25rem; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid var(--green);
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover { background: var(--green-dark); border-color: var(--green-dark); }
+.btn-outline { background: transparent; color: var(--green); }
+.btn-outline:hover { background: var(--green); color: var(--white); }
+.hero .btn-outline { color: var(--white); border-color: var(--white); }
+.hero .btn-outline:hover { background: var(--white); color: var(--green-dark); }
+
+/* ---------- Sections ---------- */
+.section { max-width: 1100px; margin: 0 auto; padding: calc(var(--space) * 2) var(--space); }
+.section-tint { background: var(--green-tint); max-width: none; }
+.section-tint > .inner { max-width: 1100px; margin: 0 auto; }
+
+/* ---------- Cards (menu items, events) ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space);
+}
+.card {
+  background: var(--white);
+  border: 1px solid #DDE9DE;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.card-img {
+  width: 100%;
+  height: 180px;        /* fixed height keeps images small and uniform */
+  object-fit: cover;
+}
+.card-body { padding: 1rem 1.1rem 1.25rem; }
+.card-body h3 { margin: 0 0 0.25rem; font-size: 1.2rem; }
+.card-body p { margin: 0 0 0.5rem; color: var(--gray); font-size: 0.97rem; }
+.price { font-weight: 700; color: var(--green); }
+
+/* ---------- Gallery ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ---------- Forms (reservations, order, contact) ---------- */
+label { display: block; margin: 1rem 0 0.25rem; font-weight: 600; }
+input, select, textarea {
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.65rem 0.8rem;
+  font: inherit;
+  border: 1px solid #B8C7B9;
+  border-radius: 8px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--green-dark); color: var(--green-tint); padding: var(--space); }
+.site-footer a { color: var(--white); }
+
+/* ---------- Accessibility ---------- */
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+.hero :focus-visible, .site-footer :focus-visible { outline-color: var(--white); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .hero { min-height: 60vh; }
+  .nav ul { gap: 0.9rem; }
+  body { background: hotpink !important; }
+}

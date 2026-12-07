@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fieldnotes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <h1>Fieldnotes</h1>
+  <p>Short writing from people paying attention.</p>
+</header>
+<main>
+  <section class="composer" aria-labelledby="compose-h">
+    <h2 id="compose-h">Write a post</h2>
+    <form id="post-form" autocomplete="off">
+      <label>Your name <input id="p-author" maxlength="40" required></label>
+      <label>Title <input id="p-title" maxlength="100" required></label>
+      <label>Post <textarea id="p-body" rows="5" maxlength="3000" required></textarea></label>
+      <button type="submit">Publish post</button>
+    </form>
+  </section>
+  <p id="empty" hidden>No posts yet. Write the first one above.</p>
+  <section id="feed" aria-live="polite"></section>
+</main>
+<footer>Posts, comments and likes are saved in this browser only.</footer>
+<script src="script.js"></script>
+</body>
+</html>
+    
+</body>
+</html>
